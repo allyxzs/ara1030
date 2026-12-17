@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-label="Shannon index by habitat">
+<rect width="760" height="420" rx="24" fill="#0b0f14"/>
+<text x="36" y="52" fill="#eef4f8" font-family="sans-serif" font-size="25" font-weight="700">ARA 1030 · Biodiversity Monitor — Shannon H&#8242;</text>
+<text x="36" y="128" fill="#a8b6c2" font-family="sans-serif" font-size="19">Gallery forest</text>
+<rect x="230" y="104" width="440" height="32" rx="16" fill="#ffffff22"/>
+<rect x="230" y="104" width="266" height="32" rx="16" fill="#2ee6a8"/>
+<text x="724" y="128" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">1.82</text>
+<text x="36" y="224" fill="#a8b6c2" font-family="sans-serif" font-size="19">Wetland edge</text>
+<rect x="230" y="200" width="440" height="32" rx="16" fill="#ffffff22"/>
+<rect x="230" y="200" width="216" height="32" rx="16" fill="#ffb03c"/>
+<text x="724" y="224" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">1.47</text>
+<text x="36" y="320" fill="#a8b6c2" font-family="sans-serif" font-size="19">Degraded pasture</text>
+<rect x="230" y="296" width="440" height="32" rx="16" fill="#ffffff22"/>
+<rect x="230" y="296" width="158" height="32" rx="16" fill="#ffb03c"/>
+<text x="724" y="320" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">1.08</text>
+</svg>
