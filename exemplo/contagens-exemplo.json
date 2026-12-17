@@ -1,0 +1,39 @@
+{
+  "habitats": [
+    {
+      "name": "Gallery forest",
+      "baselineRichness": 9,
+      "counts": {
+        "toucan": 14,
+        "howler monkey": 9,
+        "agouti": 22,
+        "morpho butterfly": 31,
+        "leafcutter ant": 48,
+        "tree frog": 26,
+        "capybara": 7,
+        "harpy eagle": 2
+      }
+    },
+    {
+      "name": "Wetland edge",
+      "baselineRichness": 8,
+      "counts": {
+        "heron": 18,
+        "ibis": 25,
+        "caiman": 6,
+        "dragonfly": 64,
+        "frog": 40,
+        "snail kite": 4
+      }
+    },
+    {
+      "name": "Degraded pasture",
+      "baselineRichness": 10,
+      "counts": {
+        "cattle egret": 72,
+        "grasshopper": 55,
+        "fire ant": 90
+      }
+    }
+  ]
+}
